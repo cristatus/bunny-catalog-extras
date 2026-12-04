@@ -78,7 +78,7 @@
       "tags": [
         "remote-access"
       ],
-      "version": "18.11.14"
+      "version": "18.11.15"
     },
     "teleport-connect": {
       "description": "Desktop app for accessing Teleport-protected SSH, Kubernetes, and database infrastructure",
@@ -88,9 +88,9 @@
       "tags": [
         "remote-access"
       ],
-      "version": "18.11.14"
+      "version": "18.11.15"
     }
   },
-  "updated": "2026-12-01T12:26:41Z",
+  "updated": "2026-12-04T11:43:56Z",
   "version": 1
 }

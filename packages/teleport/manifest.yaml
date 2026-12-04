@@ -1,7 +1,7 @@
 id: teleport
 name: Teleport
 description: tsh and tctl, the client tools for Teleport-protected SSH, Kubernetes, and database infrastructure
-version: "18.11.14"
+version: "18.11.15"
 kind: cli
 tags: [remote-access]
 homepage: https://goteleport.com/
@@ -12,10 +12,10 @@ sources:
     # server (teleport), tbot, and teleport-update alongside the client
     # tools, so prepare extracts only tsh/tctl instead of the whole 790MB
     # unpacked tree.
-    - url: "https://apt.releases.teleport.dev/ubuntu/pool/stable/v18/t/teleport/teleport_18.11.14_amd64.deb"
+    - url: "https://apt.releases.teleport.dev/ubuntu/pool/stable/v18/t/teleport/teleport_18.11.15_amd64.deb"
       file: "teleport-{version}.deb"
-      sha256: "dd41a8623397b37ecd3b3573c448c1498781f17badef51065b69337c9c3431b0"
-      size: 230128096
+      sha256: "b3278bf951b1d9beb4ad5313cfb52ce9d7336aad18b18c3f211af73293ef5c96"
+      size: 230127764
       update:
         type: debian
         root: https://apt.releases.teleport.dev/ubuntu
