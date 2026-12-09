@@ -38,7 +38,7 @@
       "tags": [
         "kubernetes"
       ],
-      "version": "1.37.3"
+      "version": "1.37.4"
     },
     "minikube": {
       "description": "Run a single-node Kubernetes cluster locally on a container or VM driver",
@@ -78,7 +78,7 @@
       "tags": [
         "remote-access"
       ],
-      "version": "18.11.15"
+      "version": "18.11.16"
     },
     "teleport-connect": {
       "description": "Desktop app for accessing Teleport-protected SSH, Kubernetes, and database infrastructure",
@@ -88,9 +88,9 @@
       "tags": [
         "remote-access"
       ],
-      "version": "18.11.15"
+      "version": "18.11.16"
     }
   },
-  "updated": "2026-12-08T08:44:09Z",
+  "updated": "2026-12-09T08:04:33Z",
   "version": 1
 }

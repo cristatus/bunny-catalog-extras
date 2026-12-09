@@ -1,7 +1,7 @@
 id: teleport-connect
 name: Teleport Connect
 description: Desktop app for accessing Teleport-protected SSH, Kubernetes, and database infrastructure
-version: "18.11.15"
+version: "18.11.16"
 kind: app
 tags: [remote-access]
 homepage: https://goteleport.com/
@@ -10,10 +10,10 @@ sources:
     # Teleport publishes only an apt repo, no portable tarball with a checksum,
     # so take the .deb from the pool and unpack it on any distro (the Cursor
     # approach). Pool files are versioned and immutable, so the pin stays valid.
-    - url: "https://apt.releases.teleport.dev/ubuntu/pool/stable/v18/t/teleport-connect/teleport-connect_18.11.15_amd64.deb"
+    - url: "https://apt.releases.teleport.dev/ubuntu/pool/stable/v18/t/teleport-connect/teleport-connect_18.11.16_amd64.deb"
       file: "teleport-connect-{version}.deb"
-      sha256: "7a62cbedbcf36fb71b153d5dc210d7354851d2d8fee50d388964d4b746888e47"
-      size: 138279072
+      sha256: "f80c0c580e81354f84026ee530596555e2dfec493482a4c55742a251537c98a9"
+      size: 138270924
       update:
         type: debian
         root: https://apt.releases.teleport.dev/ubuntu
