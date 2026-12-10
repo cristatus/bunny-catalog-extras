@@ -58,7 +58,7 @@
       "tags": [
         "storage"
       ],
-      "version": "1.76.0"
+      "version": "1.76.1"
     },
     "restic": {
       "description": "Fast, secure backup program with deduplication, encryption, and pruning",
@@ -91,6 +91,6 @@
       "version": "18.11.16"
     }
   },
-  "updated": "2026-12-09T08:04:33Z",
+  "updated": "2026-12-10T11:39:02Z",
   "version": 1
 }
