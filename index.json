@@ -38,7 +38,7 @@
       "tags": [
         "kubernetes"
       ],
-      "version": "1.37.4"
+      "version": "1.38.0"
     },
     "minikube": {
       "description": "Run a single-node Kubernetes cluster locally on a container or VM driver",
@@ -91,6 +91,6 @@
       "version": "18.11.18"
     }
   },
-  "updated": "2026-12-15T17:09:08Z",
+  "updated": "2026-12-17T03:36:35Z",
   "version": 1
 }

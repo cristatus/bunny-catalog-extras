@@ -1,7 +1,7 @@
 id: kubectl
 name: kubectl
 description: The Kubernetes command-line tool for running commands against clusters
-version: "1.37.4"
+version: "1.38.0"
 kind: cli
 tags: [kubernetes]
 homepage: https://kubernetes.io/docs/reference/kubectl/
@@ -9,8 +9,8 @@ license: Apache-2.0
 sources:
     - url: "https://dl.k8s.io/release/v{version}/bin/linux/amd64/kubectl"
       file: "kubectl-{version}"
-      sha256: "dbb78632a3ce9f64c5dbe98bf4200d3063ef67f806745cdf95caf0e1497f4ca8"
-      size: 61964450
+      sha256: "1926169e7cc6b4db41157ea544fb523ef2bf610602d2685839e5628fea9c6cdd"
+      size: 60825760
       update:
         # stable.txt holds the current release tag and nothing else; the
         # binary's sha256 sits beside it as a bare-digest sidecar.
